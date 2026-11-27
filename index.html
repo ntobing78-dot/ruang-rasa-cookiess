@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#173D32">
+<meta name="description" content="Ruang Rasa Cookies — katalog 50 pilihan kue kering rumahan. Pesan mudah melalui WhatsApp.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://cdn.jsdelivr.net https://fonts.googleapis.com; img-src 'self' data:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
+<title>Ruang Rasa Cookies | Katalog Kue Kering</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#produk">Lewati ke katalog</a>
+<header class="header"><div class="wrap nav">
+<a class="brand" href="#beranda"><span class="brand-icon">R</span><span><b>Ruang Rasa</b><small>COOKIES · HOMEMADE</small></span></a>
+<button class="menu" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+<nav id="navLinks"><a href="#beranda">Beranda</a><a href="#tentang">Tentang</a><a href="#produk">Katalog</a><a href="#kontak">Kontak</a></nav>
+<button class="cart-open" id="openCart">🛍 Keranjang <span id="cartCount">0</span></button>
+</div></header>
+<main>
+<section class="hero" id="beranda"><div class="wrap hero-grid"><div><span class="eyebrow">DIBUAT DENGAN SEPENUH HATI</span><h1>Temukan renyahnya <em>kebahagiaan</em> di setiap gigitan.</h1><p>50 pilihan kue kering rumahan untuk menemani momen istimewa, berbagi cerita, dan menikmati waktu bersama keluarga.</p><div class="hero-actions"><a class="btn gold" href="#produk">Jelajahi 50 Produk <span>↗</span></a><a class="simple-link" href="#tentang">Cerita kami</a></div><div class="hero-caption">✦ Freshly made · Homemade goodness · Pesan praktis</div></div>
+<div class="hero-photo"><img src="images/hero.webp" alt="Aneka kue kering rumahan" fetchpriority="high"><div class="floating"><b>50</b><span>pilihan kue kering</span></div></div></div></section>
+<section class="benefits"><div class="wrap benefit-grid"><div><b>50 Pilihan</b><span>Beragam rasa dan bentuk</span></div><div><b>Homemade</b><span>Dibuat dengan perhatian</span></div><div><b>Mudah Dipesan</b><span>Langsung melalui WhatsApp</span></div></div></section>
+<section class="section about" id="tentang"><div class="wrap about-grid"><div class="about-pic"><img src="images/tentang.webp" alt="Proses pembuatan kue rumahan" loading="lazy"></div><div><span class="kicker">CERITA RUANG RASA</span><h2>Rasa rumahan untuk momen yang berkesan.</h2><p>Ruang Rasa Cookies menghadirkan pilihan kue kering rumahan dengan aneka rasa dan tekstur. Jelajahi katalog, pilih favoritmu, lalu kirim pesanan langsung kepada kami melalui WhatsApp.</p><p>Setiap produk pada katalog dilengkapi informasi harga dan foto representatif agar kamu lebih mudah menentukan pilihan.</p><div class="checks"><span>✓ 50 pilihan produk</span><span>✓ Katalog mudah dicari</span><span>✓ Pemesanan langsung ke penjual</span></div></div></div></section>
+<section class="section catalog" id="produk"><div class="wrap"><div class="section-head"><div><span class="kicker">KATALOG PILIHAN</span><h2>Temukan kue favoritmu</h2><p>Pilih dari 50 jenis kue kering. Setiap harga merupakan harga contoh per toples.</p></div><span class="total" id="productTotal">50 produk</span></div>
+<div class="tools"><label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Cari nama kue..." aria-label="Cari produk"></label><div class="filters" id="categoryFilters"></div></div>
+<div class="product-grid" id="productGrid" aria-live="polite"></div><p class="empty hidden" id="emptyState">Produk tidak ditemukan. Coba kata kunci atau kategori lain.</p>
+</div></section>
+<section class="cta"><div class="wrap cta-inner"><div><span class="kicker">ADA YANG INGIN DITANYAKAN?</span><h2>Pesan kue favoritmu hari ini.</h2><p>Hubungi kami untuk bertanya tentang pilihan produk dan pemesanan.</p></div><a class="btn light" id="ctaWhatsapp" href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer">Hubungi WhatsApp ↗</a></div></section>
+</main>
+<footer id="kontak"><div class="wrap footer-grid"><div><a class="brand footer-brand" href="#beranda"><span class="brand-icon">R</span><span><b>Ruang Rasa</b><small>COOKIES · HOMEMADE</small></span></a><p>Kue kering rumahan untuk menemani momen istimewa.</p></div><div><h3>Jelajahi</h3><a href="#beranda">Beranda</a><a href="#tentang">Tentang Kami</a><a href="#produk">Katalog Produk</a></div><div><h3>Informasi</h3><p>Medan, Sumatera Utara</p><p>Senin–Sabtu · 08.00–17.00 WIB</p><a id="footerWhatsapp" href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer">WhatsApp: 0812-3456-7890</a></div><div><h3>Pengaturan Toko</h3><p>Atur nomor WhatsApp tujuan pesanan.</p><button class="setting-link" id="openSettings">Atur nomor WhatsApp →</button></div></div><div class="wrap footer-bottom"><span>© <span id="year"></span> Ruang Rasa Cookies.</span><a href="#beranda">Kembali ke atas ↑</a></div></footer>
+<div class="overlay hidden" id="overlay"></div>
+<aside class="drawer" id="cartDrawer" aria-label="Keranjang belanja" aria-hidden="true"><div class="drawer-head"><div><span class="kicker">PESANANMU</span><h2>Keranjang</h2></div><button class="close" id="closeCart" aria-label="Tutup keranjang">×</button></div><div class="cart-items" id="cartItems"></div><div class="drawer-foot"><div class="sum"><span>Total sementara</span><b id="cartTotal">Rp0</b></div><button class="btn primary full" id="checkoutButton">Pesan melalui WhatsApp ↗</button><small>Pesanan dikirim ke WhatsApp penjual untuk konfirmasi.</small></div></aside>
+<section class="modal hidden" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" data-close-modal aria-label="Tutup">×</button><div id="productModalContent"></div></section>
+<section class="modal settings hidden" id="settingsModal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle"><button class="modal-close" data-close-modal aria-label="Tutup">×</button><span class="kicker">PENGATURAN TOKO</span><h2 id="settingsTitle">Nomor WhatsApp</h2><p>Gunakan kode negara, tanpa tanda + atau spasi. Contoh: 6281234567890.</p><form id="settingsForm"><label for="whatsappInput">Nomor WhatsApp penjual</label><input id="whatsappInput" type="tel" inputmode="numeric" maxlength="15" pattern="[0-9]{10,15}" required placeholder="6281234567890"><div class="actions"><button class="btn primary" type="submit">Simpan nomor</button><button class="btn outline" type="button" data-close-modal>Batal</button></div></form></section>
+<div class="toasts" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+</body></html>
